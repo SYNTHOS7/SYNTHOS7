@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050505" />
+      <stop offset="50%" stop-color="#0b0d12" />
+      <stop offset="100%" stop-color="#050505" />
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#fafafa" stop-opacity="0.11" />
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="75%" r="36%">
+      <stop offset="0%" stop-color="#d97757" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+    <linearGradient id="scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fafafa" stop-opacity="0" />
+      <stop offset="50%" stop-color="#fafafa" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#fafafa" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fafafa" stop-opacity="0" />
+      <stop offset="30%" stop-color="#fafafa" stop-opacity="0.45" />
+      <stop offset="70%" stop-color="#fafafa" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#fafafa" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes scanline { 0% { transform: translateY(-90px); } 100% { transform: translateY(340px); } }
+      @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      .blink { animation: pulse 1.2s ease-in-out infinite; }
+      .dot { animation: pulse 2.2s ease-in-out infinite; }
+      .scanner { animation: scanline 6s linear infinite; }
+      .orbit { animation: float 5s ease-in-out infinite; }
+      .orbit2 { animation: float 6.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glow)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glowLeft)" />
+
+  <!-- Subtle scan beam -->
+  <g clip-path="url(#clip)">
+    <rect class="scanner" x="0" y="0" width="1200" height="72" fill="url(#scan)" />
+  </g>
+
+  <!-- Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.5" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5" />
+
+  <!-- Top status bar -->
+  <g transform="translate(56, 44)">
+    <circle class="dot" cx="6" cy="-4" r="4" fill="#22c55e" />
+    <text x="18" y="0" class="mono" font-size="12" fill="#a1a1aa" letter-spacing="1.6">ONLINE · SYNTHOS7 · OPEN TO BUILD</text>
+  </g>
+  <text x="1144" y="44" text-anchor="end" class="mono" font-size="12" fill="#52525b" letter-spacing="1.2">26.9124° N, 75.7873° E</text>
+
+  <!-- Main Title -->
+  <g transform="translate(56, 138)">
+    <text class="sans" font-size="68" font-weight="800" fill="#fafafa" letter-spacing="-2">SHLOK SHAH</text>
+    <rect class="blink" x="452" y="-50" width="5" height="54" rx="2" fill="#fafafa" />
+  </g>
+
+  <!-- Subtitle -->
+  <text x="56" y="182" class="mono" font-size="17" fill="#a1a1aa" letter-spacing="0.3">Full-Stack AI Developer  ·  Agent Systems  ·  Open Source (p5.js · SymPy)</text>
+
+  <!-- Divider -->
+  <rect x="56" y="214" width="660" height="1" fill="url(#lineGrad)" />
+
+  <!-- Bottom metric pills -->
+  <g transform="translate(56, 236)" class="mono">
+    <rect x="0" y="0" width="154" height="44" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12" />
+    <text x="14" y="18" font-size="10" fill="#71717a" letter-spacing="1">ADVERSARIAL</text>
+    <text x="14" y="34" font-size="13" font-weight="700" fill="#fafafa">28/28 Blocked</text>
+
+    <rect x="168" y="0" width="150" height="44" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12" />
+    <text x="182" y="18" font-size="10" fill="#71717a" letter-spacing="1">RETRIEVAL</text>
+    <text x="182" y="34" font-size="13" font-weight="700" fill="#fafafa">0.9556 hit@5</text>
+
+    <rect x="332" y="0" width="158" height="44" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12" />
+    <text x="346" y="18" font-size="10" fill="#71717a" letter-spacing="1">OPEN SOURCE</text>
+    <text x="346" y="34" font-size="13" font-weight="700" fill="#fafafa">p5.js &amp; SymPy</text>
+
+    <rect x="504" y="0" width="156" height="44" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12" />
+    <text x="518" y="18" font-size="10" fill="#71717a" letter-spacing="1">HACKATHONS</text>
+    <text x="518" y="34" font-size="13" font-weight="700" fill="#fafafa">MLH Winner</text>
+  </g>
+
+  <!-- Right-side minimalist geometric node graph -->
+  <g transform="translate(940, 160)" class="orbit">
+    <circle cx="0" cy="0" r="102" fill="none" stroke="#fafafa" stroke-opacity="0.08" stroke-dasharray="4 8" />
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#fafafa" stroke-opacity="0.13" />
+    <circle cx="0" cy="0" r="32" fill="#fafafa" fill-opacity="0.05" stroke="#fafafa" stroke-opacity="0.25" />
+
+    <!-- Connection edges -->
+    <line x1="0" y1="0" x2="-78" y2="-48" stroke="#fafafa" stroke-opacity="0.2" stroke-width="1" />
+    <line x1="0" y1="0" x2="86" y2="-36" stroke="#fafafa" stroke-opacity="0.2" stroke-width="1" />
+    <line x1="0" y1="0" x2="64" y2="72" stroke="#fafafa" stroke-opacity="0.2" stroke-width="1" />
+    <line x1="0" y1="0" x2="-68" y2="66" stroke="#fafafa" stroke-opacity="0.2" stroke-width="1" />
+    <line x1="-78" y1="-48" x2="86" y2="-36" stroke="#fafafa" stroke-opacity="0.08" stroke-width="1" />
+    <line x1="86" y1="-36" x2="64" y2="72" stroke="#fafafa" stroke-opacity="0.08" stroke-width="1" />
+    <line x1="64" y1="72" x2="-68" y2="66" stroke="#fafafa" stroke-opacity="0.08" stroke-width="1" />
+
+    <!-- Core -->
+    <text x="0" y="5" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#fafafa">AI</text>
+
+    <!-- Nodes -->
+    <g class="orbit2">
+      <circle cx="-78" cy="-48" r="17" fill="#0b0d12" stroke="#d97757" stroke-opacity="0.8" />
+      <text x="-78" y="-44" text-anchor="middle" class="mono" font-size="9" fill="#fafafa">MCP</text>
+
+      <circle cx="86" cy="-36" r="17" fill="#0b0d12" stroke="#ED225D" stroke-opacity="0.8" />
+      <text x="86" y="-32" text-anchor="middle" class="mono" font-size="9" fill="#fafafa">p5.js</text>
+
+      <circle cx="64" cy="72" r="17" fill="#0b0d12" stroke="#65a30d" stroke-opacity="0.85" />
+      <text x="64" y="76" text-anchor="middle" class="mono" font-size="8.5" fill="#fafafa">SymPy</text>
+
+      <circle cx="-68" cy="66" r="17" fill="#0b0d12" stroke="#fafafa" stroke-opacity="0.45" />
+      <text x="-68" y="70" text-anchor="middle" class="mono" font-size="9" fill="#fafafa">RAG</text>
+    </g>
+  </g>
+
+  <clipPath id="clip">
+    <rect width="1200" height="320" rx="16" />
+  </clipPath>
+</svg>

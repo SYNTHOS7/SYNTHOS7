@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:111827,100:050505&height=210&section=header&text=SHLOK%20SHAH&fontSize=64&fontColor=fafafa&fontAlignY=38&desc=Full-Stack%20AI%20Developer%20%C2%B7%20Agent%20Systems%20%C2%B7%20Edge%20ML&descSize=18&descColor=a1a1aa&descAlignY=62&animation=fadeIn" alt="Shlok Shah Header" />
+<img width="100%" src="./assets/hero.svg" alt="Shlok Shah — Full-Stack AI Developer" />
 
 <a href="https://synthos7.github.io/Portfolio/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=FAFAFA&center=true&vCenter=true&width=640&lines=Building+production+AI+agents+%26+RAG+systems;Open+Source+Contributor+@+Processing+Foundation+%26+SymPy;Claude+Certified+Architect+%26+Developer;MLH+Winner+%C2%B7+Razorpay+Buildathon+Top+100;Text-to-SQL+%C2%B7+MCP+Servers+%C2%B7+pgvector+%C2%B7+TinyML" alt="Typing SVG" />
@@ -116,6 +116,9 @@ philosophy:   "Ship fast. Measure everything. Trust nothing without an eval."
 
 </div>
 
+<!-- OSS_PRS:START -->
+<p align="center"><sub>Auto-synced daily via GitHub Actions &nbsp;·&nbsp; <b>3 Merged</b> &nbsp;·&nbsp; <b>3 Open</b></sub></p>
+
 | Org / Repo | PR | Title | Status |
 | :--- | :---: | :--- | :---: |
 | **`sympy/sympy`** | [#31501](https://github.com/sympy/sympy/pull/31501) | Fix hang in complex root isolation (`#31498`) | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) |
@@ -124,6 +127,7 @@ philosophy:   "Ship fast. Measure everything. Trust nothing without an eval."
 | **`processing/p5.js`** | [#9528](https://github.com/processing/p5.js/pull/9528) | `fix`: reject negative index in `p5.Vector.setValue()` | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) |
 | **`processing/p5.js`** | [#9536](https://github.com/processing/p5.js/pull/9536) | `fix(webgpu)`: avoid returning padding records on struct StorageBuffer read | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square&logo=git&logoColor=white) |
 | **`processing/p5.js`** | [#9519](https://github.com/processing/p5.js/pull/9519) | `fix`: reject out-of-bounds image pixel writes | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square&logo=git&logoColor=white) |
+<!-- OSS_PRS:END -->
 
 ---
 
@@ -166,6 +170,12 @@ philosophy:   "Ship fast. Measure everything. Trust nothing without an eval."
 ---
 
 ### `05` · Open Source & Telemetry
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D Isometric Contribution Graph" width="100%" />
+</div>
+
+<br />
 
 <div align="center">
   <picture>
