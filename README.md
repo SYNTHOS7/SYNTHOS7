@@ -144,10 +144,20 @@ philosophy:   "Ship fast. Measure everything. Trust nothing without an eval."
 
 ---
 
-### `04` · Telemetry
+### `04` · Open Source & Telemetry
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SYNTHOS7&show_icons=true&bg_color=0d1117&border_color=1f2937&title_color=fafafa&text_color=a1a1aa&icon_color=fafafa" alt="GitHub Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SYNTHOS7/SYNTHOS7/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SYNTHOS7/SYNTHOS7/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/SYNTHOS7/SYNTHOS7/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SYNTHOS7&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&border_color=1f2937&title_color=fafafa&text_color=a1a1aa&icon_color=fafafa" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SYNTHOS7&layout=compact&bg_color=0d1117&border_color=1f2937&title_color=fafafa&text_color=a1a1aa" alt="Top Languages" />
 </div>
 
@@ -156,7 +166,7 @@ philosophy:   "Ship fast. Measure everything. Trust nothing without an eval."
 </div>
 
 <div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=SYNTHOS7&bg_color=0d1117&color=a1a1aa&line=fafafa&point=fafafa&area=true&area_color=27272a&hide_border=true" alt="Contribution Activity Graph" />
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=SYNTHOS7&bg_color=0d1117&color=a1a1aa&line=fafafa&point=fafafa&area=true&area_color=27272a&hide_border=true&custom_title=SYNTHOS7%20Open%20Source%20Contribution%20Graph" alt="Contribution Activity Graph" />
 </div>
 
 ---
