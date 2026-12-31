@@ -121,12 +121,12 @@ philosophy:   "Ship fast. Measure everything. Trust nothing without an eval."
 
 | Org / Repo | PR | Title | Status |
 | :--- | :---: | :--- | :---: |
-| **`sympy/sympy`** | [#31501](https://github.com/sympy/sympy/pull/31501) | Fix hang in complex root isolation (`#31498`) | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) |
+| **`sympy/sympy`** | [#31501](https://github.com/sympy/sympy/pull/31501) | Fix hang in complex root isolation (#31498) | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) |
+| **`sympy/sympy`** | [#31250](https://github.com/sympy/sympy/pull/31250) | ntheory: correct nthroot_mod root selection documentation | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square&logo=git&logoColor=white) |
 | **`sympy/sympy`** | [#31227](https://github.com/sympy/sympy/pull/31227) | Add circle and tangent line plot to geometry docs | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) |
-| **`sympy/sympy`** | [#31250](https://github.com/sympy/sympy/pull/31250) | `ntheory`: correct `nthroot_mod` root selection documentation | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square&logo=git&logoColor=white) |
-| **`processing/p5.js`** | [#9528](https://github.com/processing/p5.js/pull/9528) | `fix`: reject negative index in `p5.Vector.setValue()` | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) |
-| **`processing/p5.js`** | [#9536](https://github.com/processing/p5.js/pull/9536) | `fix(webgpu)`: avoid returning padding records on struct StorageBuffer read | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square&logo=git&logoColor=white) |
-| **`processing/p5.js`** | [#9519](https://github.com/processing/p5.js/pull/9519) | `fix`: reject out-of-bounds image pixel writes | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square&logo=git&logoColor=white) |
+| **`processing/p5.js`** | [#9536](https://github.com/processing/p5.js/pull/9536) | fix(webgpu): avoid returning padding records on struct StorageBuffer read | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square&logo=git&logoColor=white) |
+| **`processing/p5.js`** | [#9519](https://github.com/processing/p5.js/pull/9519) | fix: reject out-of-bounds image pixel writes | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square&logo=git&logoColor=white) |
+| **`processing/p5.js`** | [#9528](https://github.com/processing/p5.js/pull/9528) | fix: reject negative index in p5.Vector.setValue() | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) |
 <!-- OSS_PRS:END -->
 
 ---
@@ -188,8 +188,8 @@ philosophy:   "Ship fast. Measure everything. Trust nothing without an eval."
 <br />
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SYNTHOS7&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&border_color=1f2937&title_color=fafafa&text_color=a1a1aa&icon_color=fafafa" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SYNTHOS7&layout=compact&bg_color=0d1117&border_color=1f2937&title_color=fafafa&text_color=a1a1aa" alt="Top Languages" />
+  <img height="175" src="./assets/stats.svg" alt="GitHub Stats" />
+  <img height="175" src="./assets/langs.svg" alt="Top Languages" />
 </div>
 
 <div align="center">

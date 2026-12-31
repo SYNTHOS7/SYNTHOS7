@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="190" viewBox="0 0 390 190">
+  <defs>
+    <style>
+      .title { font: 700 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #fafafa; }
+      .label { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #a1a1aa; }
+      .value { font: 700 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #fafafa; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="389" height="189" rx="10" fill="#0d1117" stroke="#1f2937" />
+  <text x="24" y="34" class="title">SYNTHOS7&apos;s GitHub Stats</text>
+  <line x1="24" y1="46" x2="366" y2="46" stroke="#1f2937" />
+  <text x="24" y="68" class="label">Public Repositories</text><text x="366" y="68" text-anchor="end" class="value">18</text><text x="24" y="92" class="label">Total Stars Earned</text><text x="366" y="92" text-anchor="end" class="value">4</text><text x="24" y="116" class="label">OSS PRs Merged</text><text x="366" y="116" text-anchor="end" class="value">3</text><text x="24" y="140" class="label">OSS PRs Open</text><text x="366" y="140" text-anchor="end" class="value">3</text><text x="24" y="164" class="label">GitHub Followers</text><text x="366" y="164" text-anchor="end" class="value">4</text>
+</svg>
