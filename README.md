@@ -117,7 +117,7 @@ philosophy:   "Ship fast. Measure everything. Trust nothing without an eval."
 </div>
 
 <!-- OSS_PRS:START -->
-<p align="center"><sub>Auto-synced daily via GitHub Actions &nbsp;·&nbsp; <b>3 Merged</b> &nbsp;·&nbsp; <b>3 Open</b></sub></p>
+<p align="center"><sub>Auto-synced daily via GitHub Actions &nbsp;·&nbsp; <b>4 Merged</b> &nbsp;·&nbsp; <b>2 Open</b></sub></p>
 
 | Org / Repo | PR | Title | Status |
 | :--- | :---: | :--- | :---: |
@@ -125,7 +125,7 @@ philosophy:   "Ship fast. Measure everything. Trust nothing without an eval."
 | **`sympy/sympy`** | [#31250](https://github.com/sympy/sympy/pull/31250) | ntheory: correct nthroot_mod root selection documentation | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square&logo=git&logoColor=white) |
 | **`sympy/sympy`** | [#31227](https://github.com/sympy/sympy/pull/31227) | Add circle and tangent line plot to geometry docs | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) |
 | **`processing/p5.js`** | [#9536](https://github.com/processing/p5.js/pull/9536) | fix(webgpu): avoid returning padding records on struct StorageBuffer read | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square&logo=git&logoColor=white) |
-| **`processing/p5.js`** | [#9519](https://github.com/processing/p5.js/pull/9519) | fix: reject out-of-bounds image pixel writes | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square&logo=git&logoColor=white) |
+| **`processing/p5.js`** | [#9519](https://github.com/processing/p5.js/pull/9519) | fix: reject out-of-bounds image pixel writes | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) |
 | **`processing/p5.js`** | [#9528](https://github.com/processing/p5.js/pull/9528) | fix: reject negative index in p5.Vector.setValue() | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) |
 <!-- OSS_PRS:END -->
 
